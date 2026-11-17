@@ -130,6 +130,94 @@ func ringBySpringNFA(studentInfo []string) int {
 
 	freshman1stBreuState := 6
 	freshman2Or3rdBreuState := 7
+	freshmanTwoogeState := 8
+	freshman3GState := 9
+	freshmanFOSOState := 10
+	freshmanIcebergState := 11
+	freshmanSigmaBetaState := 12
+	freshman3rdBergState := 13
+	freshman4thBergState := 14
+	freshmanShilohState := 15
+	freshmanAcaciaState := 16
+	freshmanHomesteadState := 17
+	freshmanFoundationState := 18
+	freshmanSammyIIState := 19
+	freshmanBroHoState := 20
+	freshmanPenthouseState := 21
+	freshman1stRobinState := 22
+	freshman2ndRobinState := 23
+	freshman3rdRobinState := 24
+	freshman1stWestWengatzState := 25
+	freshman1stEastWengatzState := 26
+	freshman2ndWestWengatzState := 27
+	freshman2ndCenterWengatzState := 28
+	freshman2ndEastWengatzState := 29
+	freshman3rdWestWengatzState := 30
+	freshman3rdCenterWengatzState := 31
+	freshman3rdEastWengatzState := 32
+	freshman1stWestOlsonState := 33
+	freshman1stEastOlsonState := 34
+	freshman2ndWestOlsonState := 35
+	freshman2ndCenterOlsonState := 36
+	freshman2ndEastOlsonState := 37
+	freshman3rdWestOlsonState := 38
+	freshman3rdCenterOlsonState := 39
+	freshman3rdEastOlsonState := 40
+	freshmanCellarState := 41
+	freshman1stNorthEnglishState := 42
+	freshman1stSouthEnglishState := 43
+	freshman2ndNorthEnglishState := 44
+	freshman2ndCenterEnglishState := 45
+	freshman2ndEastEnglishState := 46
+	freshman3rdNorthEnglishState := 47
+	freshman3rdCenterEnglishState := 48
+	freshman3rdSouthEnglishState := 49
+	freshmanApartmentState := 50
+	middleYear1stBreuState := 51
+	middleYear2Or3rdBreuState := 52
+	middleYearTwoogeState := 53
+	middleYear3GState := 54
+	middleYearFOSOState := 55
+	middleYearIcebergState := 56
+	middleYearSigmaBetaState := 57
+	middleYear3rdBergState := 58
+	middleYear4thBergState := 59
+	middleYearShilohState := 60
+	middleYearAcaciaState := 61
+	middleYearHomesteadState := 62
+	middleYearFoundationState := 63
+	middleYearSammyIIState := 64
+	middleYearBroHoState := 65
+	middleYearPenthouseState := 66
+	middleYear1stRobinState := 67
+	middleYear2ndRobinState := 68
+	middleYear3rdRobinState := 69
+	middleYear1stWestWengatzState := 70
+	middleYear1stEastWengatzState := 71
+	middleYear2ndWestWengatzState := 72
+	middleYear2ndCenterWengatzState := 73
+	middleYear2ndEastWengatzState := 74
+	middleYear3rdWestWengatzState := 75
+	middleYear3rdCenterWengatzState := 76
+	middleYear3rdEastWengatzState := 77
+	middleYear1stWestOlsonState := 78
+	middleYear1stEastOlsonState := 79
+	middleYear2ndWestOlsonState := 80
+	middleYear2ndCenterOlsonState := 81
+	middleYear2ndEastOlsonState := 82
+	middleYear3rdWestOlsonState := 83
+	middleYear3rdCenterOlsonState := 84
+	middleYear3rdEastOlsonState := 85
+	middleYearCellarState := 86
+	middleYear1stNorthEnglishState := 87
+	middleYear1stSouthEnglishState := 88
+	middleYear2ndNorthEnglishState := 87
+	middleYear2ndCenterEnglishState := 90
+	middleYear2ndEastEnglishState := 91
+	middleYear3rdNorthEnglishState := 92
+	middleYear3rdCenterEnglishState := 93
+	middleYear3rdSouthEnglishState := 94
+	middleYearApartmentState := 95
 
 	for symbol := range studentInfo {
 		switch state {
@@ -159,91 +247,91 @@ func ringBySpringNFA(studentInfo []string) int {
 			case "3rd Breu":
 				state = freshman2Or3rdBreuState
 			case "Twooge":
-				return -1
+				state = freshmanTwoogeState
 			case "3G":
-				return -1
+				state = freshman3GState
 			case "FOSO":
-				return -1
+				state = freshmanFOSOState
 			case "Iceberg":
-				return -1
+				state = freshmanIcebergState
 			case "Sigma Beta":
-				return -1
+				state = freshmanSigmaBetaState
 			case "3rd Berg":
-				return -1
+				state = freshman3rdBergState
 			case "4th Berg":
-				return -1
+				state = freshman4thBergState
 			case "Shiloh":
-				return -1
+				state = freshmanShilohState
 			case "Acacia":
-				return -1
+				state = freshmanAcaciaState
 			case "Homestead":
-				return -1
+				state = freshmanHomesteadState
 			case "Foundation":
-				return -1
+				state = freshmanFoundationState
 			case "Sammy II":
-				return -1
+				state = freshmanSammyIIState
 			case "BroHo":
-				return -1
+				state = freshmanBroHoState
 			case "Penthouse":
-				return -1
+				state = freshmanPenthouseState
 			case "1st Robin":
-				return -1
+				state = freshman1stRobinState
 			case "2nd Robin":
-				return -1
+				state = freshman2ndRobinState
 			case "3rd Robin":
-				return -1
+				state = freshman3rdRobinState
 			case "1st West Wengatz":
-				return -1
+				state = freshman1stWestWengatzState
 			case "1st East Wengatz":
-				return -1
+				state = freshman1stEastWengatzState
 			case "2nd West Wengatz":
-				return -1
+				state = freshman2ndWestWengatzState
 			case "2nd Center Wengatz":
-				return -1
+				state = freshman2ndCenterWengatzState
 			case "2nd East Wengatz":
-				return -1
+				state = freshman2ndEastWengatzState
 			case "3rd West Wengatz":
-				return -1
+				state = freshman3rdWestWengatzState
 			case "3rd Center Wengatz":
-				return -1
+				state = freshman3rdCenterWengatzState
 			case "3rd East Wengatz":
-				return -1
+				state = freshman3rdEastWengatzState
 			case "1st West Olson":
-				return -1
+				state = freshman1stWestOlsonState
 			case "1st East Olson":
-				return -1
+				state = freshman1stEastOlsonState
 			case "2nd West Olson":
-				return -1
+				state = freshman2ndWestOlsonState
 			case "2nd Center Olson":
-				return -1
+				state = freshman2ndCenterOlsonState
 			case "2nd East Olson":
-				return -1
+				state = freshman2ndEastOlsonState
 			case "3rd West Olson":
-				return -1
+				state = freshman3rdWestOlsonState
 			case "3rd Center Olson":
-				return -1
+				state = freshman3rdCenterOlsonState
 			case "3rd East Olson":
-				return -1
+				state = freshman3rdEastOlsonState
 			case "Cellar":
-				return -1
+				state = freshmanCellarState
 			case "1st North English":
-				return -1
+				state = freshman1stNorthEnglishState
 			case "1st South English":
-				return -1
+				state = freshman1stSouthEnglishState
 			case "2nd North English":
-				return -1
+				state = freshman2ndNorthEnglishState
 			case "2nd Center English":
-				return -1
+				state = freshman2ndCenterEnglishState
 			case "2nd East English":
-				return -1
+				state = freshman2ndEastEnglishState
 			case "3rd North English":
-				return -1
+				state = freshman3rdNorthEnglishState
 			case "3rd Center English":
-				return -1
+				state = freshman3rdCenterEnglishState
 			case "3rd South English":
-				return -1
+				state = freshman3rdSouthEnglishState
 			case "Apartment or townhouse":
-				return -1
+				state = freshmanApartmentState
 			case "Off campus":
 				state = offCampusState
 				break
@@ -255,102 +343,144 @@ func ringBySpringNFA(studentInfo []string) int {
 		case middleYearState:
 			switch studentInfo[symbol] {
 			case "1st Breu":
-				return -1
+				state = middleYear1stBreuState
 			case "2 Breu":
-				return -1
+				state = middleYear2Or3rdBreuState
 			case "3rd Breu":
-				return -1
+				state = middleYear2Or3rdBreuState
 			case "Twooge":
-				return -1
+				state = middleYearTwoogeState
 			case "3G":
-				return -1
+				state = middleYear3GState
 			case "FOSO":
-				return -1
+				state = middleYearFOSOState
 			case "Iceberg":
-				return -1
+				state = middleYearIcebergState
 			case "Sigma Beta":
-				return -1
+				state = middleYearSigmaBetaState
 			case "3rd Berg":
-				return -1
+				state = middleYear3rdBergState
 			case "4th Berg":
-				return -1
+				state = middleYear4thBergState
 			case "Shiloh":
-				return -1
+				state = middleYearShilohState
 			case "Acacia":
-				return -1
+				state = middleYearAcaciaState
 			case "Homestead":
-				return -1
+				state = middleYearHomesteadState
 			case "Foundation":
-				return -1
+				state = middleYearFoundationState
 			case "Sammy II":
-				return -1
+				state = middleYearSammyIIState
 			case "BroHo":
-				return -1
+				state = middleYearBroHoState
 			case "Penthouse":
-				return -1
+				state = middleYearPenthouseState
 			case "1st Robin":
-				return -1
+				state = middleYear1stRobinState
 			case "2nd Robin":
-				return -1
+				state = middleYear2ndRobinState
 			case "3rd Robin":
-				return -1
+				state = middleYear3rdRobinState
 			case "1st West Wengatz":
-				return -1
+				state = middleYear1stWestWengatzState
 			case "1st East Wengatz":
-				return -1
+				state = middleYear1stEastWengatzState
 			case "2nd West Wengatz":
-				return -1
+				state = middleYear2ndWestWengatzState
 			case "2nd Center Wengatz":
-				return -1
+				state = middleYear2ndCenterWengatzState
 			case "2nd East Wengatz":
-				return -1
+				state = middleYear2ndEastWengatzState
 			case "3rd West Wengatz":
-				return -1
+				state = middleYear3rdWestWengatzState
 			case "3rd Center Wengatz":
-				return -1
+				state = middleYear3rdCenterWengatzState
 			case "3rd East Wengatz":
-				return -1
+				state = middleYear3rdEastWengatzState
 			case "1st West Olson":
-				return -1
+				state = middleYear1stWestOlsonState
 			case "1st East Olson":
-				return -1
+				state = middleYear1stEastOlsonState
 			case "2nd West Olson":
-				return -1
+				state = middleYear2ndWestOlsonState
 			case "2nd Center Olson":
-				return -1
+				state = middleYear2ndCenterOlsonState
 			case "2nd East Olson":
-				return -1
+				state = middleYear2ndEastOlsonState
 			case "3rd West Olson":
-				return -1
+				state = middleYear3rdWestOlsonState
 			case "3rd Center Olson":
-				return -1
+				state = middleYear3rdCenterOlsonState
 			case "3rd East Olson":
-				return -1
+				state = middleYear3rdEastOlsonState
 			case "Cellar":
-				return -1
+				state = middleYearCellarState
 			case "1st North English":
-				return -1
+				state = middleYear1stNorthEnglishState
 			case "1st South English":
-				return -1
+				state = middleYear1stSouthEnglishState
 			case "2nd North English":
-				return -1
+				state = middleYear2ndNorthEnglishState
 			case "2nd Center English":
-				return -1
+				state = middleYear2ndCenterEnglishState
 			case "2nd East English":
-				return -1
+				state = middleYear2ndEastEnglishState
 			case "3rd North English":
-				return -1
+				state = middleYear3rdNorthEnglishState
 			case "3rd Center English":
-				return -1
+				state = middleYear3rdCenterEnglishState
 			case "3rd South English":
-				return -1
+				state = middleYear3rdSouthEnglishState
 			case "Apartment or townhouse":
-				return -1
+				state = middleYearApartmentState
 			case "Off campus":
 				state = offCampusState
 				break
 			case "Online":
 				state = onlineState
+				break
+			}
+
+		case freshman1stBreuState:
+			switch studentInfo[symbol] {
+			case "Art, Film, and Media":
+				break
+			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
+				break
+			case "Biology, Environmental Science, and Sustainability":
+				break
+			case "Cornwall School of Business and Leadership":
+				break
+			case "Chemistry and Biochemistry":
+				break
+			case "Communication":
+				break
+			case "Computer Science and Artificial Intelligence":
+				break
+			case "Education":
+				break
+			case "English and Modern Languages":
+				break
+			case "Higher Education":
+				break
+			case "History, Global, and Political Studies":
+				break
+			case "Kinesiology":
+				break
+			case "Mathematics":
+				break
+			case "Music, Theatre, and Dance":
+				break
+			case "Physician Assistant Studies":
+				break
+			case "Physics and Engineering":
+				break
+			case "Psychology":
+				break
+			case "School of Nursing":
+				break
+			case "Sociology and Social Work":
 				break
 			}
 		}
