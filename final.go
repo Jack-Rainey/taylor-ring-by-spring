@@ -174,56 +174,51 @@ func ringBySpringDFA(studentInfo []string) int {
 	middleYear3rdSouthEnglishState := 94
 	middleYearApartmentState := 95
 
-	// spouse1stBreuState := 96
+	spouse1stBreuState := 96
 	spouse2BreuState := 97
 	spouse3rdBreuState := 98
-	/*
-		spouseTwoogeState := 99
-		spouse3GState := 100
-		spouseFOSOState := 101
-		spouseIcebergState := 102
-		spouseSigmaBetaState := 103
-		spouse3rdBergState := 104
-		spouse4thBergState := 105
-		spouseShilohState := 106
-		spouseAcaciaState := 107
-		spouseHomesteadState := 108
-		spouseFoundationState := 109
-		spouseSammyIIState := 110
-		spouseBroHoState := 111
-		spousePenthouseState := 112
-		spouse1stRobinState := 113
-		spouse2ndRobinState := 114
-		spouse3rdRobinState := 115
-		spouse1stWestWengatzState := 116
-		spouse1stEastWengatzState := 117
-		spouse2ndWestWengatzState := 118
-		spouse2ndCenterWengatzState := 119
-		spouse2ndEastWengatzState := 120
-		spouse3rdWestWengatzState := 121
-		spouse3rdCenterWengatzState := 122
-		spouse3rdEastWengatzState := 123
-		spouse1stWestOlsonState := 124
-		spouse1stEastOlsonState := 125
-		spouse2ndWestOlsonState := 126
-		spouse2ndCenterOlsonState := 127
-		spouse2ndEastOlsonState := 128
-		spouse3rdWestOlsonState := 129
-	*/
+	spouseTwoogeState := 99
+	spouse3GState := 100
+	spouseFOSOState := 101
+	spouseIcebergState := 102
+	spouseSigmaBetaState := 103
+	spouse3rdBergState := 104
+	spouse4thBergState := 105
+	spouseShilohState := 106
+	spouseAcaciaState := 107
+	spouseHomesteadState := 108
+	spouseFoundationState := 109
+	spouseSammyIIState := 110
+	spouseBroHoState := 111
+	spousePenthouseState := 112
+	spouse1stRobinState := 113
+	spouse2ndRobinState := 114
+	spouse3rdRobinState := 115
+	spouse1stWestWengatzState := 116
+	spouse1stEastWengatzState := 117
+	spouse2ndWestWengatzState := 118
+	spouse2ndCenterWengatzState := 119
+	spouse2ndEastWengatzState := 120
+	spouse3rdWestWengatzState := 121
+	spouse3rdCenterWengatzState := 122
+	spouse3rdEastWengatzState := 123
+	spouse1stWestOlsonState := 124
+	spouse1stEastOlsonState := 125
+	spouse2ndWestOlsonState := 126
+	spouse2ndCenterOlsonState := 127
+	spouse2ndEastOlsonState := 128
+	spouse3rdWestOlsonState := 129
 	spouse3rdCenterOlsonState := 130
-	/*
-		spouse3rdEastOlsonState := 131
-		spouseCellarState := 132
-		spouse1stNorthEnglishState := 133
-		spouse1stSouthEnglishState := 134
-		spouse2ndNorthEnglishState := 135
-		spouse2ndCenterEnglishState := 136
-		spouse2ndEastEnglishState := 137
-		spouse3rdNorthEnglishState := 138
-		spouse3rdCenterEnglishState := 139
-		spouse3rdSouthEnglishState := 140
-
-	*/
+	spouse3rdEastOlsonState := 131
+	spouseCellarState := 132
+	spouse1stNorthEnglishState := 133
+	spouse1stSouthEnglishState := 134
+	spouse2ndNorthEnglishState := 135
+	spouse2ndCenterEnglishState := 136
+	spouse2ndEastEnglishState := 137
+	spouse3rdNorthEnglishState := 138
+	spouse3rdCenterEnglishState := 139
+	spouse3rdSouthEnglishState := 140
 	spouseApartmentState := 141
 
 	failedState := 142
@@ -554,10 +549,10 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = unknownState
+				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "English and Modern Languages":
 				state = unknownState
@@ -575,7 +570,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Physician Assistant Studies":
 				state = unknownState
