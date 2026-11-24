@@ -375,7 +375,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Communication":
-				state = failedState
+				state = spouseApartmentState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
@@ -3101,6 +3101,67 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			}
+
+		case middleYearApartmentState:
+			switch studentInfo[symbol] {
+			case "Art, Film, and Media":
+				state = unknownState
+				break
+			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
+				state = unknownState
+				break
+			case "Biology, Environmental Science, and Sustainability":
+				state = spouse1stBreuState
+				break
+			case "Cornwall School of Business and Leadership":
+				state = unknownState
+				break
+			case "Chemistry and Biochemistry":
+				state = unknownState
+				break
+			case "Communication":
+				state = unknownState
+				break
+			case "Computer Science and Artificial Intelligence":
+				state = unknownState
+				break
+			case "Education":
+				state = unknownState
+				break
+			case "English and Modern Languages":
+				state = unknownState
+				break
+			case "Higher Education":
+				state = unknownState
+				break
+			case "History, Global, and Political Studies":
+				state = unknownState
+				break
+			case "Kinesiology":
+				state = unknownState
+				break
+			case "Mathematics":
+				state = unknownState
+				break
+			case "Music, Theatre, and Dance":
+				state = unknownState
+				break
+			case "Physician Assistant Studies":
+				state = unknownState
+				break
+			case "Physics and Engineering":
+				state = unknownState
+				break
+			case "Psychology":
+				state = unknownState
+				break
+			case "School of Nursing":
+				state = unknownState
+				break
+			case "Sociology and Social Work":
+				state = unknownState
+				break
+			}
 		}
 	}
 
@@ -3110,7 +3171,7 @@ func ringBySpringDFA(studentInfo []string) int {
 func ringBySpringMessage(outputState int) string {
 	switch outputState {
 	case 3:
-		return "Senior scramble scrambled your hopes of love."
+		return "Senior scramble scrambled your hopes for love."
 	case 5:
 		return "The ability to touch grass is an unspoken requirement to finding a spouse. Since you're allergic to grass, I hate to break it to you but you're also allergic to romance."
 	case 56:
