@@ -177,8 +177,8 @@ func ringBySpringDFA(studentInfo []string) int {
 	spouse1stBreuState := 56
 	spouse2BreuState := 57
 	spouse3rdBreuState := 58
-	// spouseTwoogeState := 59
-	// spouse3GState := 60
+	spouseTwoogeState := 59
+	spouse3GState := 60
 	spouseFOSOState := 61
 	spouseIcebergState := 62
 	spouseSigmaBetaState := 63
@@ -187,7 +187,7 @@ func ringBySpringDFA(studentInfo []string) int {
 	// spouseShilohState := 66
 	// spouseAcaciaState := 67
 	// spouseHomesteadState := 68
-	// spouseFoundationState := 69
+	spouseFoundationState := 69
 	spouseSammyIIState := 70
 	// spouseBroHoState := 71
 	// spousePenthouseState := 72
@@ -224,8 +224,6 @@ func ringBySpringDFA(studentInfo []string) int {
 	failedState := 102
 	unknownState := 103
 	higherEducationState := 104
-	spouseBerg3State := 105
-	engineeringFailedState := 107
 
 	for symbol := range studentInfo {
 		switch state {
@@ -408,7 +406,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = failedState
@@ -442,7 +440,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -469,7 +467,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -503,7 +501,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -530,7 +528,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -546,7 +544,68 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYearTwoogeState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
+				state = spouse1stBreuState
+				break
+			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = unknownState
+				break
+			case "Biology, Environmental Science, and Sustainability":
+				state = spouseFOSOState
+				break
+			case "Cornwall School of Business and Leadership":
+				state = unknownState
+				break
+			case "Chemistry and Biochemistry":
+				state = unknownState
+				break
+			case "Communication":
+				state = spouseFOSOState
+				break
+			case "Computer Science and Artificial Intelligence":
+				state = failedState
+				break
+			case "Education":
+				state = spouseFOSOState
+				break
+			case "English and Modern Languages":
+				state = spouseFOSOState
+				break
+			case "Higher Education":
+				state = unknownState
+				break
+			case "History, Global, and Political Studies":
+				state = unknownState
+				break
+			case "Kinesiology":
+				state = spouseSammyIIState
+				break
+			case "Mathematics":
+				state = unknownState
+				break
+			case "Music, Theatre, and Dance":
+				state = spouseFOSOState
+				break
+			case "Physician Assistant Studies":
+				state = unknownState
+				break
+			case "Physics and Engineering":
+				state = failedState
+				break
+			case "Psychology":
+				state = spouseFOSOState
+				break
+			case "School of Nursing":
+				state = unknownState
+				break
+			case "Sociology and Social Work":
+				state = unknownState
+				break
+			}
+
+		case middleYear3GState:
+			switch studentInfo[symbol] {
+			case "Art, Film, and Media":
+				state = spouseFOSOState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = unknownState
@@ -567,77 +626,16 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = failedState
 				break
 			case "Education":
-				state = spouseFOSOState
+				state = unknownState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Higher Education":
 				state = unknownState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
 				state = spouseFOSOState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = engineeringFailedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
-
-		case middleYear3GState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
 				break
 			case "Kinesiology":
 				state = unknownState
@@ -652,13 +650,13 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Sociology and Social Work":
 				state = unknownState
@@ -671,13 +669,13 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Chemistry and Biochemistry":
 				state = unknownState
@@ -686,7 +684,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = spouse3GState
 				break
 			case "Education":
 				state = unknownState
@@ -704,16 +702,16 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = offCampusState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Physician Assistant Studies":
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = spouse3GState
 				break
 			case "Psychology":
 				state = unknownState
@@ -747,7 +745,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -774,7 +772,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -808,7 +806,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -835,7 +833,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -869,7 +867,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = spouseFoundationState
 				break
 			case "Education":
 				state = unknownState
@@ -896,7 +894,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -930,7 +928,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = spouseFoundationState
 				break
 			case "Education":
 				state = unknownState
@@ -957,7 +955,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -991,7 +989,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1018,7 +1016,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1052,7 +1050,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1079,7 +1077,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1113,7 +1111,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1140,7 +1138,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1174,7 +1172,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = spouse3rdBergState
 				break
 			case "Education":
 				state = unknownState
@@ -1201,7 +1199,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1235,7 +1233,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1262,7 +1260,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1296,7 +1294,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1323,7 +1321,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1357,7 +1355,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1384,7 +1382,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1418,7 +1416,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1445,7 +1443,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1479,7 +1477,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1506,7 +1504,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1540,7 +1538,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1567,7 +1565,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1601,7 +1599,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1628,7 +1626,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1662,7 +1660,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1689,7 +1687,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1723,7 +1721,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1750,7 +1748,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1784,7 +1782,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1811,7 +1809,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1845,7 +1843,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1872,7 +1870,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1906,7 +1904,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1933,7 +1931,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -1967,7 +1965,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -1994,7 +1992,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2028,7 +2026,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2055,7 +2053,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2089,7 +2087,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2116,7 +2114,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2150,7 +2148,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2177,7 +2175,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2211,7 +2209,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2238,7 +2236,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2272,7 +2270,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2299,7 +2297,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2333,7 +2331,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2360,7 +2358,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2394,7 +2392,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2421,7 +2419,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2455,7 +2453,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2482,7 +2480,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2516,7 +2514,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2543,7 +2541,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2577,7 +2575,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2604,7 +2602,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2665,7 +2663,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2699,7 +2697,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2726,7 +2724,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2760,7 +2758,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2787,7 +2785,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2821,7 +2819,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2848,7 +2846,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2882,7 +2880,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2909,7 +2907,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -2943,7 +2941,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -2970,7 +2968,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -3004,7 +3002,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -3031,7 +3029,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -3065,7 +3063,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = unknownState
@@ -3092,7 +3090,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = unknownState
@@ -3126,7 +3124,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Education":
 				state = failedState
@@ -3141,7 +3139,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = failedState
 				break
 			case "Kinesiology":
-				state = spouseBerg3State
+				state = spouse3rdBergState
 				break
 			case "Mathematics":
 				state = failedState
@@ -3150,10 +3148,10 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse2ndRobinState
 				break
 			case "Physician Assistant Studies":
-				state = spouseBerg3State
+				state = spouse3rdBergState
 				break
 			case "Physics and Engineering":
-				state = engineeringFailedState
+				state = failedState
 				break
 			case "Psychology":
 				state = spouse2ndNorthEnglishState
@@ -3184,11 +3182,11 @@ func ringBySpringMessage(outputState int) string {
 	case 58:
 		return "Storm's a Breuing! A cumulonimbus of love is coming your way from 3rd Breu!"
 	case 59:
-		return "You will find your wife on Twooge!"
+		return "The changing season wasn't the only one you fell for at Twooge's autumn open house. You'll find your wife there!"
 	case 60:
 		return "You will find your wife on 3G!"
 	case 61:
-		return "You will find your husband on FOSO!"
+		return "Know that your husband would fight his way through an army of Nerf guns for you because he's coming from FOSO!"
 	case 62:
 		return "Ice ice baby. Your husband is on Iceberg!"
 	case 63:
@@ -3275,10 +3273,6 @@ func ringBySpringMessage(outputState int) string {
 		return "The developers didn't have enough information to make an educated guess for this state. Please contact the developers if you have useful information to provide."
 	case 104:
 		return "Ahhhhh you have time. Or do you? You get nervous looking around as everyone is getting rings. You keep saying to yourself, 'I have more time no need to worry', as you are very much worrying."
-	case 105:
-		return "Your wife is in Berg 3"
-	case 107:
-		return "You look up and all you can see are formulas and circuits. You begin to design an AI girlfriend. That's the same... right?"
 	default:
 		return "A bug occurred. Please contact the developers with the inputs you provided to get this fixed."
 	}
