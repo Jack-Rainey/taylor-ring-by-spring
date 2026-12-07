@@ -190,26 +190,26 @@ func ringBySpringDFA(studentInfo []string) int {
 	spouseFoundationState := 69
 	spouseSammyIIState := 70
 	// spouseBroHoState := 71
-	// spousePenthouseState := 72
+	spousePenthouseState := 72
 	spouse1stRobinState := 73
 	spouse2ndRobinState := 74
 	// spouse3rdRobinState := 75
-	// spouse1stWestWengatzState := 76
-	// spouse1stEastWengatzState := 77
-	// spouse2ndWestWengatzState := 78
-	// spouse2ndCenterWengatzState := 79
-	// spouse2ndEastWengatzState := 80
+	spouse1stWestWengatzState := 76
+	spouse1stEastWengatzState := 77
+	spouse2ndWestWengatzState := 78
+	spouse2ndCenterWengatzState := 79
+	spouse2ndEastWengatzState := 80
 	spouse3rdWestWengatzState := 81
 	spouse3rdCenterWengatzState := 82
 	spouse3rdEastWengatzState := 83
-	// spouse1stWestOlsonState := 84
-	// spouse1stEastOlsonState := 85
-	// spouse2ndWestOlsonState := 86
-	// spouse2ndCenterOlsonState := 87
+	spouse1stWestOlsonState := 84
+	spouse1stEastOlsonState := 85
+	spouse2ndWestOlsonState := 86
+	spouse2ndCenterOlsonState := 87
 	spouse2ndEastOlsonState := 88
-	// spouse3rdWestOlsonState := 89
+	spouse3rdWestOlsonState := 89
 	spouse3rdCenterOlsonState := 90
-	// spouse3rdEastOlsonState := 91
+	spouse3rdEastOlsonState := 91
 	spouseCellarState := 92
 	spouse1stNorthEnglishState := 93
 	// spouse1stSouthEnglishState := 94
@@ -385,25 +385,25 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse2BreuState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse3rdBreuState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse3rdBreuState
 				break
 			case "History, Global, and Political Studies":
 				state = spouseApartmentState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse2BreuState
 				break
 			case "Mathematics":
 				state = spouse2BreuState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse3rdCenterOlsonState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Physics and Engineering":
 				state = failedState
@@ -412,10 +412,10 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = failedState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse3rdBreuState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
@@ -428,10 +428,10 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Chemistry and Biochemistry":
 				state = unknownState
@@ -440,7 +440,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = failedState
+				state = spouse1stBreuState
 				break
 			case "Education":
 				state = unknownState
@@ -458,7 +458,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Music, Theatre, and Dance":
 				state = unknownState
@@ -470,7 +470,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "School of Nursing":
 				state = unknownState
@@ -483,7 +483,7 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYear3rdBreuState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = spouse1stBreuState
@@ -519,7 +519,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Music, Theatre, and Dance":
 				state = unknownState
@@ -879,7 +879,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseIcebergState
 				break
 			case "Kinesiology":
 				state = spouseIcebergState
@@ -1187,7 +1187,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse1stWestOlsonState
 				break
 			case "Mathematics":
 				state = unknownState
@@ -1579,316 +1579,30 @@ func ringBySpringDFA(studentInfo []string) int {
 			}
 
 		case middleYear1stWestWengatzState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse3rdWestOlsonState
 
 		case middleYear1stEastWengatzState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse2ndWestOlsonState
+			break
 
 		case middleYear2ndWestWengatzState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse1stWestOlsonState
+			break
 
 		case middleYear2ndCenterWengatzState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse1stEastOlsonState
+			break
 
 		case middleYear2ndEastWengatzState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse2ndCenterOlsonState
+			break
 
 		case middleYear3rdWestWengatzState:
 			state = spouse2ndEastOlsonState
 			break
 
 		case middleYear3rdCenterWengatzState:
-			state = spouse3rdCenterOlsonState
+			state = spouse3rdEastOlsonState
 			break
 
 		case middleYear3rdEastWengatzState:
@@ -1896,374 +1610,32 @@ func ringBySpringDFA(studentInfo []string) int {
 			break
 
 		case middleYear1stWestOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse2ndWestWengatzState
+			break
 
 		case middleYear1stEastOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse2ndCenterWengatzState
+			break
 
 		case middleYear2ndWestOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse1stEastWengatzState
+			break
 
 		case middleYear2ndCenterOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse2ndEastWengatzState
+			break
 
 		case middleYear2ndEastOlsonState:
 			state = spouse3rdWestWengatzState
 			break
 
 		case middleYear3rdWestOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = unknownState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = unknownState
-				break
-			case "Chemistry and Biochemistry":
-				state = unknownState
-				break
-			case "Communication":
-				state = unknownState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = failedState
-				break
-			case "Education":
-				state = unknownState
-				break
-			case "English and Modern Languages":
-				state = unknownState
-				break
-			case "Higher Education":
-				state = unknownState
-				break
-			case "History, Global, and Political Studies":
-				state = unknownState
-				break
-			case "Kinesiology":
-				state = unknownState
-				break
-			case "Mathematics":
-				state = unknownState
-				break
-			case "Music, Theatre, and Dance":
-				state = unknownState
-				break
-			case "Physician Assistant Studies":
-				state = unknownState
-				break
-			case "Physics and Engineering":
-				state = failedState
-				break
-			case "Psychology":
-				state = unknownState
-				break
-			case "School of Nursing":
-				state = unknownState
-				break
-			case "Sociology and Social Work":
-				state = unknownState
-				break
-			}
+			state = spouse1stWestWengatzState
+			break
 
 		case middleYear3rdCenterOlsonState:
-			switch studentInfo[symbol] {
-			case "Art, Film, and Media":
-				state = spouse3rdEastWengatzState
-				break
-			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = spouse3rdEastWengatzState
-				break
-			case "Biology, Environmental Science, and Sustainability":
-				state = spouse1stBreuState
-				break
-			case "Cornwall School of Business and Leadership":
-				state = spouse3rdEastWengatzState
-				break
-			case "Chemistry and Biochemistry":
-				state = spouse3rdEastWengatzState
-				break
-			case "Communication":
-				state = spouse3rdEastWengatzState
-				break
-			case "Computer Science and Artificial Intelligence":
-				state = spouse1stBreuState
-				break
-			case "Education":
-				state = spouse3rdEastWengatzState
-				break
-			case "English and Modern Languages":
-				state = spouse3rdEastWengatzState
-				break
-			case "Higher Education":
-				state = spouse3rdEastWengatzState
-				break
-			case "History, Global, and Political Studies":
-				state = spouse3rdEastWengatzState
-				break
-			case "Kinesiology":
-				state = spouse3rdEastWengatzState
-				break
-			case "Mathematics":
-				state = spouse3rdEastWengatzState
-				break
-			case "Music, Theatre, and Dance":
-				state = spouse3rdEastWengatzState
-				break
-			case "Physician Assistant Studies":
-				state = spouse3rdEastWengatzState
-				break
-			case "Physics and Engineering":
-				state = spouse3rdEastWengatzState
-				break
-			case "Psychology":
-				state = spouse3rdEastWengatzState
-				break
-			case "School of Nursing":
-				state = spouse3rdEastWengatzState
-				break
-			case "Sociology and Social Work":
-				state = spouse3rdEastWengatzState
-				break
-			}
+			state = spouse3rdEastWengatzState
+			break
 
 		case middleYear3rdEastOlsonState:
 			state = spouse3rdCenterWengatzState
