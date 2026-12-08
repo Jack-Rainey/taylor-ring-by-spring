@@ -24,19 +24,15 @@ func getStudentInfoHelper(inputMessage string, retryInputMessage string, validIn
 }
 
 func getStudentInfo(schoolYears []string, departments []string, wings []string) []string {
-	var year string
-	var majorDepartment string
-	var wing string
-
-	year = getStudentInfoHelper(
+	year := getStudentInfoHelper(
 		"Enter your school year: ",
 		"Please enter a valid school year: ",
 		schoolYears)
-	wing = getStudentInfoHelper(
+	wing := getStudentInfoHelper(
 		"Enter your floor and wing if applicable: ",
 		"Please enter a valid floor/wing: ",
 		wings)
-	majorDepartment = getStudentInfoHelper(
+	majorDepartment := getStudentInfoHelper(
 		"Enter your major's department: ",
 		"Please enter a valid major department: ",
 		departments)
@@ -155,9 +151,12 @@ func ringBySpringMessage(outputState int) string {
 	}
 }
 
+func ringBySpringDFAAndGetMessage(studentInfo []string) string {
+	return ringBySpringMessage(ringBySpringDFA(studentInfo))
+}
+
 func testVersion(schoolYears []string, departments []string, wings []string) {
 	file, err := os.Create("case_outputs.txt")
-
 	if err != nil {
 		fmt.Println(err)
 		return
@@ -173,8 +172,7 @@ func testVersion(schoolYears []string, departments []string, wings []string) {
 				fmt.Fprintln(output, "      ", wing)
 
 				studentInfo := []string{year, wing, department}
-				outputState := ringBySpringDFA(studentInfo)
-				message := ringBySpringMessage(outputState)
+				message := ringBySpringDFAAndGetMessage(studentInfo)
 				fmt.Fprintln(output, "         ", message)
 			}
 		}
@@ -185,8 +183,7 @@ func testVersion(schoolYears []string, departments []string, wings []string) {
 
 func producitonVersion(schoolYears []string, departments []string, wings []string) {
 	studentInfo := getStudentInfo(schoolYears, departments, wings)
-	outputState := ringBySpringDFA(studentInfo)
-	message := ringBySpringMessage(outputState)
+	message := ringBySpringDFAAndGetMessage(studentInfo)
 
 	fmt.Println(message)
 }
