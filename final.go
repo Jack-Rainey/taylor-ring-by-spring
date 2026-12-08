@@ -3,6 +3,7 @@ package main
 import (
 	"bufio"
 	"fmt"
+	"io"
 	"os"
 	"slices"
 )
@@ -155,20 +156,31 @@ func ringBySpringMessage(outputState int) string {
 }
 
 func testVersion(schoolYears []string, departments []string, wings []string) {
+	file, err := os.Create("case_outputs.txt")
+
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+
+	output := io.MultiWriter(os.Stdout, file)
+
 	for _, year := range schoolYears {
-		fmt.Println(year)
+		fmt.Fprintln(output, year)
 		for _, department := range departments {
-			fmt.Println("   ", department)
+			fmt.Fprintln(output, "   ", department)
 			for _, wing := range wings {
-				fmt.Println("      ", wing)
+				fmt.Fprintln(output, "      ", wing)
+
 				studentInfo := []string{year, wing, department}
 				outputState := ringBySpringDFA(studentInfo)
 				message := ringBySpringMessage(outputState)
-
-				fmt.Println("         ", message)
+				fmt.Fprintln(output, "         ", message)
 			}
 		}
 	}
+
+	file.Close()
 }
 
 func producitonVersion(schoolYears []string, departments []string, wings []string) {
