@@ -217,13 +217,14 @@ func ringBySpringDFA(studentInfo []string) int {
 	spouse2ndCenterEnglishState := 96
 	// spouse2ndSouthEnglishState := 97
 	// spouse3rdNorthEnglishState := 98
-	// spouse3rdCenterEnglishState := 99
+	spouse3rdCenterEnglishState := 99
 	// spouse3rdSouthEnglishState := 100
 	spouseApartmentState := 101
 
 	failedState := 102
 	unknownState := 103
 	higherEducationState := 104
+	spouseOffCampusState := 105
 
 	for symbol := range studentInfo {
 		switch state {
@@ -547,16 +548,16 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse1stBreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Biology, Environmental Science, and Sustainability":
 				state = spouseFOSOState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Communication":
 				state = spouseFOSOState
@@ -571,34 +572,34 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseFOSOState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Kinesiology":
 				state = spouseSammyIIState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Music, Theatre, and Dance":
 				state = spouseFOSOState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Physics and Engineering":
-				state = failedState
+				state = spouseOffCampusState
 				break
 			case "Psychology":
 				state = spouseFOSOState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			}
 
@@ -608,65 +609,65 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseFOSOState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "English and Modern Languages":
 				state = spouseFOSOState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "History, Global, and Political Studies":
 				state = spouseFOSOState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseOffCampusState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			case "School of Nursing":
 				state = spouseFOSOState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseFOSOState
 				break
 			}
 
 		case middleYearFOSOState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = spouse3GState
@@ -678,49 +679,49 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseTwoogeState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = spouse3GState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Mathematics":
-				state = offCampusState
+				state = spouseOffCampusState
 				break
 			case "Music, Theatre, and Dance":
 				state = spouseTwoogeState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "Physics and Engineering":
 				state = spouse3GState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse3GState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseTwoogeState
 				break
 			}
 
@@ -1215,7 +1216,7 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYearSammyIIState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = unknownState
@@ -1227,13 +1228,13 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseApartmentState
 				break
 			case "Communication":
-				state = unknownState
+				state = failedState
 				break
 			case "Computer Science and Artificial Intelligence":
-				state = failedState
+				state = spouse3rdCenterEnglishState
 				break
 			case "Education":
 				state = unknownState
@@ -1340,7 +1341,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseOffCampusState
 				break
 			case "Biology, Environmental Science, and Sustainability":
 				state = unknownState
@@ -1367,7 +1368,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = unknownState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Kinesiology":
 				state = unknownState
@@ -1705,61 +1706,61 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYear1stNorthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseOffCampusState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = failedState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = failedState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = failedState
 				break
 			case "Communication":
-				state = unknownState
+				state = failedState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = failedState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = failedState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = failedState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = failedState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseOffCampusState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = failedState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
@@ -2293,7 +2294,7 @@ func ringBySpringMessage(outputState int) string {
 	case 70:
 		return "Kaboo would be very proud because your husband is coming from Sammy II!"
 	case 71:
-		return "You're marrying into a cult. What are you thinking marrying into the Brotherhood? Wait. What's that sou–\n\nClap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nHEY, EVERYBODY LOVES THE SNAKE!\nHEY, SPEEEEEEEEEEECH!"
+		return "You're marrying into a cult. What are you thinking marrying into the Brotherhood? Wait. What's that sou–\n\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nHEY, EVERYBODY LOVES THE SNAKE!\nHEY, SPEEEEEEEEEEECH!"
 	case 72:
 		return "Your husband is rich and makes great pancakes in Penthouse!"
 	case 73:
@@ -2360,6 +2361,8 @@ func ringBySpringMessage(outputState int) string {
 		return "The developers didn't have enough information to make an educated guess for this state. Please contact the developers if you have useful information to provide."
 	case 104:
 		return "Ahhhhh you have time. Or do you? You get nervous looking around as everyone is getting rings. You keep saying to yourself, 'I have more time no need to worry', as you are very much worrying."
+	case 105:
+		return "Your spouse doesn't go to Taylor. Fortunately or unfortunately for you this means that no one will believe you're dating."
 	default:
 		return "A bug occurred. Please contact the developers with the inputs you provided to get this fixed."
 	}
