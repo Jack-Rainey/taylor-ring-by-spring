@@ -67,12 +67,12 @@ func ringBySpringDFA(studentInfo []string) int {
 	spouseSigmaBetaState := 63
 	spouse3rdBergState := 64
 	spouse4thBergState := 65
-	// spouseShilohState := 66
+	spouseShilohState := 66
 	// spouseAcaciaState := 67
 	// spouseHomesteadState := 68
 	spouseFoundationState := 69
 	spouseSammyIIState := 70
-	// spouseBroHoState := 71
+	spouseBroHoState := 71
 	spousePenthouseState := 72
 	spouse1stRobinState := 73
 	spouse2ndRobinState := 74
@@ -98,10 +98,10 @@ func ringBySpringDFA(studentInfo []string) int {
 	// spouse1stSouthEnglishState := 94
 	spouse2ndNorthEnglishState := 95
 	spouse2ndCenterEnglishState := 96
-	// spouse2ndSouthEnglishState := 97
-	// spouse3rdNorthEnglishState := 98
+	spouse2ndSouthEnglishState := 97
+	spouse3rdNorthEnglishState := 98
 	spouse3rdCenterEnglishState := 99
-	// spouse3rdSouthEnglishState := 100
+	spouse3rdSouthEnglishState := 100
 	spouseApartmentState := 101
 
 	failedState := 102
@@ -854,260 +854,260 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYearShilohState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			}
 
 		case middleYearAcaciaState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseIcebergState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseFoundationState
 				break
 			}
 
 		case middleYearHomesteadState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse2BreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse3rdBergState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouse4thBergState
 				break
 			}
 
 		case middleYearFoundationState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = spouse3rdBergState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Kinesiology":
 				state = spouse1stWestOlsonState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseShilohState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseShilohState
 				break
 			}
 
 		case middleYearSammyIIState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = failedState
+				state = spouse3rdCenterEnglishState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouse3rdNorthEnglishState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse3rdSouthEnglishState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouse3rdNorthEnglishState
 				break
 			case "Chemistry and Biochemistry":
 				state = spouseApartmentState
@@ -1119,101 +1119,101 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse3rdCenterEnglishState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse3rdCenterEnglishState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse3rdSouthEnglishState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse3rdNorthEnglishState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse3rdSouthEnglishState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse3rdCenterEnglishState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouse3rdCenterEnglishState
 				break
 			case "Music, Theatre, and Dance":
 				state = spouseCellarState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouse3rdSouthEnglishState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouse3rdCenterEnglishState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse3rdNorthEnglishState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouse3rdNorthEnglishState
 				break
 			}
 
 		case middleYearBroHoState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse2ndRobinState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouse2ndNorthEnglishState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse2ndSouthEnglishState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouse2ndSouthEnglishState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouse3rdCenterOlsonState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouse2ndNorthEnglishState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse2ndNorthEnglishState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse2ndSouthEnglishState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouse2ndNorthEnglishState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouse2ndSouthEnglishState
 				break
 			case "Physics and Engineering":
-				state = failedState
+				state = spouse1stRobinState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouse2ndNorthEnglishState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse2ndCenterEnglishState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouse2ndSouthEnglishState
 				break
 			}
 
@@ -1710,366 +1710,366 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYear2ndNorthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			}
 
 		case middleYear2ndCenterEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			}
 
 		case middleYear2ndSouthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			}
 
 		case middleYear3rdNorthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			}
 
 		case middleYear3rdCenterEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			}
 
 		case middleYear3rdSouthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			}
 
