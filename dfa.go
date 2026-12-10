@@ -8,105 +8,104 @@ func ringBySpringDFA(studentInfo []string) int {
 	middleYearState := 2
 	tooOldState := 3
 
-	onlineState := 5
+	onlineState := 4
 
-	middleYear1stBreuState := 6
-	middleYear2BreuState := 7
-	middleYear3rdBreuState := 8
-	middleYearTwoogeState := 9
-	middleYear3GState := 10
-	middleYearFOSOState := 11
-	middleYearIcebergState := 12
-	middleYearSigmaBetaState := 13
-	middleYear3rdBergState := 14
-	middleYear4thBergState := 15
-	middleYearShilohState := 16
-	middleYearAcaciaState := 17
-	middleYearHomesteadState := 18
-	middleYearFoundationState := 19
-	middleYearSammyIIState := 20
-	middleYearBroHoState := 21
-	middleYearPenthouseState := 22
-	middleYear1stRobinState := 23
-	middleYear2ndRobinState := 24
-	middleYear3rdRobinState := 25
-	middleYear1stWestWengatzState := 26
-	middleYear1stEastWengatzState := 27
-	middleYear2ndWestWengatzState := 28
-	middleYear2ndCenterWengatzState := 29
-	middleYear2ndEastWengatzState := 30
-	middleYear3rdWestWengatzState := 31
-	middleYear3rdCenterWengatzState := 32
-	middleYear3rdEastWengatzState := 33
-	middleYear1stWestOlsonState := 34
-	middleYear1stEastOlsonState := 35
-	middleYear2ndWestOlsonState := 36
-	middleYear2ndCenterOlsonState := 37
-	middleYear2ndEastOlsonState := 38
-	middleYear3rdWestOlsonState := 39
-	middleYear3rdCenterOlsonState := 40
-	middleYear3rdEastOlsonState := 41
-	middleYearCellarState := 42
-	middleYear1stNorthEnglishState := 43
-	middleYear1stSouthEnglishState := 44
-	middleYear2ndNorthEnglishState := 45
-	middleYear2ndCenterEnglishState := 46
-	middleYear2ndSouthEnglishState := 47
-	middleYear3rdNorthEnglishState := 48
-	middleYear3rdCenterEnglishState := 49
-	middleYear3rdSouthEnglishState := 50
-	middleYearApartmentState := 51
+	middleYear1stBreuState := 5
+	middleYear2BreuState := 6
+	middleYear3rdBreuState := 7
+	middleYearTwoogeState := 8
+	middleYear3GState := 9
+	middleYearFOSOState := 10
+	middleYearIcebergState := 11
+	middleYearSigmaBetaState := 12
+	middleYear3rdBergState := 13
+	middleYear4thBergState := 14
+	middleYearShilohState := 15
+	middleYearAcaciaState := 16
+	middleYearHomesteadState := 17
+	middleYearFoundationState := 18
+	middleYearSammyIIState := 19
+	middleYearBroHoState := 20
+	middleYearPenthouseState := 21
+	middleYear1stRobinState := 22
+	middleYear2ndRobinState := 23
+	middleYear3rdRobinState := 24
+	middleYear1stWestWengatzState := 25
+	middleYear1stEastWengatzState := 26
+	middleYear2ndWestWengatzState := 27
+	middleYear2ndCenterWengatzState := 28
+	middleYear2ndEastWengatzState := 29
+	middleYear3rdWestWengatzState := 30
+	middleYear3rdCenterWengatzState := 31
+	middleYear3rdEastWengatzState := 32
+	middleYear1stWestOlsonState := 33
+	middleYear1stEastOlsonState := 34
+	middleYear2ndWestOlsonState := 35
+	middleYear2ndCenterOlsonState := 36
+	middleYear2ndEastOlsonState := 37
+	middleYear3rdWestOlsonState := 38
+	middleYear3rdCenterOlsonState := 39
+	middleYear3rdEastOlsonState := 40
+	middleYearCellarState := 41
+	middleYear1stNorthEnglishState := 42
+	middleYear1stSouthEnglishState := 43
+	middleYear2ndNorthEnglishState := 44
+	middleYear2ndCenterEnglishState := 45
+	middleYear2ndSouthEnglishState := 46
+	middleYear3rdNorthEnglishState := 47
+	middleYear3rdCenterEnglishState := 48
+	middleYear3rdSouthEnglishState := 49
+	middleYearApartmentState := 50
 
-	spouse1stBreuState := 56
-	spouse2BreuState := 57
-	spouse3rdBreuState := 58
-	spouseTwoogeState := 59
-	spouse3GState := 60
-	spouseFOSOState := 61
-	spouseIcebergState := 62
-	spouseSigmaBetaState := 63
-	spouse3rdBergState := 64
-	spouse4thBergState := 65
-	spouseShilohState := 66
-	// spouseAcaciaState := 67
-	// spouseHomesteadState := 68
-	spouseFoundationState := 69
-	spouseSammyIIState := 70
-	spouseBroHoState := 71
-	spousePenthouseState := 72
-	spouse1stRobinState := 73
-	spouse2ndRobinState := 74
-	// spouse3rdRobinState := 75
-	spouse1stWestWengatzState := 76
-	spouse1stEastWengatzState := 77
-	spouse2ndWestWengatzState := 78
-	spouse2ndCenterWengatzState := 79
-	spouse2ndEastWengatzState := 80
-	spouse3rdWestWengatzState := 81
-	spouse3rdCenterWengatzState := 82
-	spouse3rdEastWengatzState := 83
-	spouse1stWestOlsonState := 84
-	spouse1stEastOlsonState := 85
-	spouse2ndWestOlsonState := 86
-	spouse2ndCenterOlsonState := 87
-	spouse2ndEastOlsonState := 88
-	spouse3rdWestOlsonState := 89
-	spouse3rdCenterOlsonState := 90
-	spouse3rdEastOlsonState := 91
-	spouseCellarState := 92
-	spouse1stNorthEnglishState := 93
-	// spouse1stSouthEnglishState := 94
-	spouse2ndNorthEnglishState := 95
-	spouse2ndCenterEnglishState := 96
-	spouse2ndSouthEnglishState := 97
-	spouse3rdNorthEnglishState := 98
-	spouse3rdCenterEnglishState := 99
-	spouse3rdSouthEnglishState := 100
-	spouseApartmentState := 101
+	spouse1stBreuState := 51
+	spouse2BreuState := 52
+	spouse3rdBreuState := 53
+	spouseTwoogeState := 54
+	spouse3GState := 55
+	spouseFOSOState := 56
+	spouseIcebergState := 57
+	spouseSigmaBetaState := 58
+	spouse3rdBergState := 59
+	spouse4thBergState := 60
+	spouseShilohState := 61
+	spouseAcaciaState := 62
+	spouseHomesteadState := 63
+	spouseFoundationState := 64
+	spouseSammyIIState := 65
+	spouseBroHoState := 66
+	spousePenthouseState := 67
+	spouse1stRobinState := 68
+	spouse2ndRobinState := 69
+	spouse3rdRobinState := 70
+	spouse1stWestWengatzState := 71
+	spouse1stEastWengatzState := 72
+	spouse2ndWestWengatzState := 73
+	spouse2ndCenterWengatzState := 74
+	spouse2ndEastWengatzState := 75
+	spouse3rdWestWengatzState := 76
+	spouse3rdCenterWengatzState := 77
+	spouse3rdEastWengatzState := 78
+	spouse1stWestOlsonState := 79
+	spouse1stEastOlsonState := 80
+	spouse2ndWestOlsonState := 81
+	spouse2ndCenterOlsonState := 82
+	spouse2ndEastOlsonState := 83
+	spouse3rdWestOlsonState := 84
+	spouse3rdCenterOlsonState := 85
+	spouse3rdEastOlsonState := 86
+	spouseCellarState := 87
+	spouse1stNorthEnglishState := 88
+	spouse1stSouthEnglishState := 89
+	spouse2ndNorthEnglishState := 90
+	spouse2ndCenterEnglishState := 91
+	spouse2ndSouthEnglishState := 92
+	spouse3rdNorthEnglishState := 93
+	spouse3rdCenterEnglishState := 94
+	spouse3rdSouthEnglishState := 95
+	spouseApartmentState := 96
 
-	failedState := 102
-	unknownState := 103
-	spouseOffCampusState := 105
+	failedState := 97
+	spouseOffCampusState := 98
 
 	for symbol := range studentInfo {
 		switch state {
@@ -308,7 +307,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse1stBreuState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Biology, Environmental Science, and Sustainability":
 				state = spouseSammyIIState
@@ -317,37 +316,37 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spousePenthouseState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = failedState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = spouse1stBreuState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Mathematics":
 				state = spouse1stBreuState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Physics and Engineering":
 				state = failedState
@@ -356,10 +355,10 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spousePenthouseState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			}
 
@@ -372,55 +371,55 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse1stBreuState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = failedState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseOffCampusState
 				break
 			case "Communication":
-				state = unknownState
+				state = failedState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Mathematics":
 				state = spouse1stBreuState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = failedState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse1stBreuState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
@@ -796,16 +795,16 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseSigmaBetaState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "Biology, Environmental Science, and Sustainability":
 				state = spouseSigmaBetaState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "Chemistry and Biochemistry":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "Communication":
 				state = spouseSigmaBetaState
@@ -820,7 +819,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseSigmaBetaState
 				break
 			case "Higher Education":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "History, Global, and Political Studies":
 				state = spouseSigmaBetaState
@@ -829,7 +828,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseSigmaBetaState
 				break
 			case "Mathematics":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "Music, Theatre, and Dance":
 				state = spouseSigmaBetaState
@@ -844,7 +843,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseSigmaBetaState
 				break
 			case "School of Nursing":
-				state = spouseSigmaBetaState
+				state = spouseHomesteadState
 				break
 			case "Sociology and Social Work":
 				state = spouseSigmaBetaState
@@ -1040,7 +1039,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseShilohState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = spouseShilohState
+				state = spouseAcaciaState
 				break
 			case "Biology, Environmental Science, and Sustainability":
 				state = spouseShilohState
@@ -1052,7 +1051,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseShilohState
 				break
 			case "Communication":
-				state = spouseShilohState
+				state = spouseAcaciaState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = spouse3rdBergState
@@ -1073,7 +1072,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouse1stWestOlsonState
 				break
 			case "Mathematics":
-				state = spouseShilohState
+				state = spouseAcaciaState
 				break
 			case "Music, Theatre, and Dance":
 				state = spouseShilohState
@@ -1088,7 +1087,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = spouseShilohState
 				break
 			case "School of Nursing":
-				state = spouseShilohState
+				state = spouseAcaciaState
 				break
 			case "Sociology and Social Work":
 				state = spouseShilohState
@@ -1146,7 +1145,7 @@ func ringBySpringDFA(studentInfo []string) int {
 				state = failedState
 				break
 			case "Psychology":
-				state = spouse3rdCenterEnglishState
+				state = spouse1stSouthEnglishState
 				break
 			case "School of Nursing":
 				state = spouse3rdNorthEnglishState
@@ -1220,244 +1219,244 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYearPenthouseState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
 				state = spouseOffCampusState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "History, Global, and Political Studies":
 				state = spouse2ndCenterEnglishState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = spouse3rdRobinState
 				break
 			}
 
 		case middleYear1stRobinState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseSammyIIState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
 		case middleYear2ndRobinState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Communication":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spouseBroHoState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
 		case middleYear3rdRobinState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Communication":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = spousePenthouseState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 
@@ -1527,61 +1526,61 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYearCellarState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = failedState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = failedState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = failedState
 				break
 			case "Communication":
-				state = unknownState
+				state = failedState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = failedState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = failedState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = failedState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = failedState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = failedState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = failedState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = spouseSammyIIState
+				state = failedState
 				break
 			}
 
@@ -1649,61 +1648,61 @@ func ringBySpringDFA(studentInfo []string) int {
 		case middleYear1stSouthEnglishState:
 			switch studentInfo[symbol] {
 			case "Art, Film, and Media":
-				state = unknownState
+				state = failedState
 				break
 			case "Biblical Studies, Christian Ministries, Intercultural Studies & Philosophy":
-				state = unknownState
+				state = failedState
 				break
 			case "Biology, Environmental Science, and Sustainability":
-				state = unknownState
+				state = failedState
 				break
 			case "Cornwall School of Business and Leadership":
-				state = unknownState
+				state = failedState
 				break
 			case "Chemistry and Biochemistry":
-				state = unknownState
+				state = failedState
 				break
 			case "Communication":
-				state = unknownState
+				state = failedState
 				break
 			case "Computer Science and Artificial Intelligence":
 				state = failedState
 				break
 			case "Education":
-				state = unknownState
+				state = failedState
 				break
 			case "English and Modern Languages":
-				state = unknownState
+				state = failedState
 				break
 			case "Higher Education":
-				state = unknownState
+				state = failedState
 				break
 			case "History, Global, and Political Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Kinesiology":
-				state = unknownState
+				state = failedState
 				break
 			case "Mathematics":
-				state = unknownState
+				state = failedState
 				break
 			case "Music, Theatre, and Dance":
-				state = unknownState
+				state = failedState
 				break
 			case "Physician Assistant Studies":
-				state = unknownState
+				state = failedState
 				break
 			case "Physics and Engineering":
 				state = failedState
 				break
 			case "Psychology":
-				state = unknownState
+				state = failedState
 				break
 			case "School of Nursing":
-				state = unknownState
+				state = failedState
 				break
 			case "Sociology and Social Work":
-				state = unknownState
+				state = failedState
 				break
 			}
 

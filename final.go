@@ -44,107 +44,105 @@ func ringBySpringMessage(outputState int) string {
 	switch outputState {
 	case 3:
 		return "Senior scramble scrambled your hopes for love."
-	case 5:
+	case 4:
 		return "The ability to touch grass is an unspoken requirement to finding a spouse. Since you're allergic to grass, I hate to break it to you but you're also allergic to romance."
-	case 56:
+	case 51:
 		return "You will steal the heart of a Breuther the way Willy the Wildebeast was stolen from their midst."
-	case 57:
+	case 52:
 		return "During Christmas escape room, you will find your wife on 2 Breu."
-	case 58:
+	case 53:
 		return "Storm's a Breuing! A cumulonimbus of love is coming your way from 3rd Breu!"
-	case 59:
+	case 54:
 		return "The changing season wasn't the only one you fell for at Twooge's autumn open house. You'll find your wife there!"
-	case 60:
+	case 55:
 		return "You will find your wife on 3G!"
-	case 61:
+	case 56:
 		return "Know that your husband would fight his way through an army of Nerf guns for you because he's coming from FOSO!"
-	case 62:
+	case 57:
 		return "Ice ice baby. Your husband is on Iceberg!"
-	case 63:
+	case 58:
 		return "Let's hope your husband is an alpha because he's coming from Sigma Beta!"
-	case 64:
+	case 59:
 		return "Your wife is on 3rd Berg!"
-	case 65:
+	case 60:
 		return "Your wife is on 4th Berg!"
-	case 66:
+	case 61:
 		return "Your wife is on Shiloh!"
-	case 67:
+	case 62:
 		return "The museum is coming alive tonight because your wife is on Acacia!"
-	case 68:
+	case 63:
 		return "Every wife wants a steady home. Good thing your husband is coming from Homestead!"
-	case 69:
+	case 64:
 		return "You want a husband with a strong foundation? Lucky for you your husband is coming from Foundation!"
-	case 70:
+	case 65:
 		return "Kaboo would be very proud because your husband is coming from Sammy II!"
-	case 71:
+	case 66:
 		return "You're marrying into a cult. What are you thinking marrying into the Brotherhood? Wait. What's that sou–\n\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nClap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. Clap. THE SNAKE!\nHEY, EVERYBODY LOVES THE SNAKE!\nHEY, SPEEEEEEEEEEECH!"
-	case 72:
+	case 67:
 		return "Your husband is rich and makes great pancakes in Penthouse!"
-	case 73:
+	case 68:
 		return "Tweet tweet. Your wife is building a nest in her heart for you in 1st Robin!"
-	case 74:
+	case 69:
 		return "Tweet tweet. Your wife is on 2nd Robin!"
-	case 75:
+	case 70:
 		return "Don't forget your shoe in the door because your wife has the moon room on 3rd Robin!"
-	case 76:
+	case 71:
 		return "Dating at Taylor can feel like a zoo at times. Good thing you'll find your husband at the zoo on 1st West Wengatz!"
-	case 77:
+	case 72:
 		return "Your husband is on 1st East Wengatz."
-	case 78:
+	case 73:
 		return "Tech-yes! Your husband is on 2nd West Wengatz."
-	case 79:
+	case 74:
 		return "Your husband is on 2nd Center Wengatz."
-	case 80:
+	case 75:
 		return "Your husband is on 2nd East Wengatz."
-	case 81:
+	case 76:
 		return "Your husband is on 3rd West Wengatz. Just make sure you're not accidentally eating any old watermelons or gourds he might have lying around the house..."
-	case 82:
+	case 77:
 		return "Your husband is currently auctioning art on 3rd Center Wengatz hoping you'll walk in."
-	case 83:
+	case 78:
 		return "Your husband is actively preparing to be a future great dad of America on 3rd East Wengatz!"
-	case 84:
+	case 79:
 		return "Your husband is on 1st West Olson."
-	case 85:
+	case 80:
 		return "Your husband is on 1st East Olson."
-	case 86:
+	case 81:
 		return "Your husband is on 2nd West Olson."
-	case 87:
+	case 82:
 		return "Your husband is on 2nd Center Olson."
-	case 88:
+	case 83:
 		return "Your husband is on 2nd East Olson."
-	case 89:
+	case 84:
 		return "Your husband is on 3rd West Olson."
-	case 90:
+	case 85:
 		return "Your husband is on 3rd Center Olson."
-	case 91:
+	case 86:
 		return "Your husband is on 3rd East Olson."
-	case 92:
+	case 87:
 		return "Your wife is braving the mold in Cellar to meet you."
-	case 93:
+	case 88:
 		return "Your wife will be your north star on 1st North English!"
-	case 94:
+	case 89:
 		return "Your wife is on 1st South English!"
-	case 95:
+	case 90:
 		return "Your wife is on 2nd North English!"
-	case 96:
+	case 91:
 		return "Your wife is on 2nd Center English!"
-	case 97:
+	case 92:
 		return "Your wife is on 2nd South English!"
-	case 98:
+	case 93:
 		return "Your wife is on 3rd North English!"
-	case 99:
+	case 94:
 		return "Your wife is on 3rd Center English!"
-	case 100:
+	case 95:
 		return "Your wife is on 3rd South English!"
-	case 101:
+	case 96:
 		return "Your spouse doesn't really like PADs because it doesn't put enough date in the name pick-a-date. You'll find your spouse in an apartment or the residential village!"
-	case 102:
+	case 97:
 		return "You will look far and wide, but you will fail to find your mate at Taylor University. Since everyone knows that singles are second class citizens and waiting for their other half to make them complete and that all hopes for finding love disappear after college, you are hereby doomed to a life of feeling worthless and incomplete, unworthy of love, and unable to be used by God."
-	case 103:
-		return "The developers didn't have enough information to make an educated guess for this state. Please contact the developers if you have useful information to provide."
-	case 104:
-		return "Ahhhhh you have time. Or do you? You get nervous looking around as everyone is getting rings. You keep saying to yourself, 'I have more time no need to worry', as you are very much worrying."
-	case 105:
+	// case 104:
+	//	return "Ahhhhh you have time. Or do you? You get nervous looking around as everyone is getting rings. You keep saying to yourself, 'I have more time no need to worry', as you are very much worrying."
+	case 98:
 		return "Your spouse doesn't go to Taylor. Fortunately or unfortunately for you this means that no one will believe you're dating."
 	default:
 		return fmt.Sprintf("A bug occurred. Please contact the developers with the inputs you provided and the following number: %d to get this fixed.", outputState)
@@ -262,6 +260,6 @@ func main() {
 		"Online",
 	}
 
-	// producitonVersion(schoolYears, departments, wings)
-	testVersion(schoolYears, departments, wings)
+	producitonVersion(schoolYears, departments, wings)
+	// testVersion(schoolYears, departments, wings)
 }
